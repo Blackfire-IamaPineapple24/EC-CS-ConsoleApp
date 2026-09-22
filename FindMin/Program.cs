@@ -8,7 +8,17 @@ namespace FindMin
         {
             Console.Title = "Find Min";
 
+            int count = GetInt("How many numbers? ");
+            int[] numbers = new int[count];
 
+            for (int i = 0; i < count; i++)
+            {
+                numbers[i] = GetInt($"Enter int [{i}]: ");
+            }
+
+            Console.WriteLine($"The minimum value entered is {numbers.Min()}.");
+
+            Console.ReadKey();
         }
 
         static int GetInt(string prompt)
