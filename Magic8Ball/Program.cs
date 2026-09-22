@@ -8,6 +8,8 @@ namespace Magic8Ball
         {
             Console.Title = "Magic 8 Ball";
 
+            Random rand = new Random();
+
             List<string> responses =
             [
                 "It is certain.",
@@ -39,7 +41,8 @@ namespace Magic8Ball
                 Console.Write("Ask a question! ");
                 Console.ReadLine();
 
-
+                int res = rand.Next(0, responses.Count);
+                Console.WriteLine(responses[res]);
             }
         }
     }
